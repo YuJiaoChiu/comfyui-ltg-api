@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-ltg-api"
+version = "1.0.0"
+description = "ComfyUI自定义节点 - 通过兔子API中转调用多种AI图像生成模型"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.28.0",
+    "Pillow>=9.0.0",
+]
+
+[tool.comfy]
+PublisherId = "ltg-api"
+DisplayName = "LTG API Nodes"
+Icon = "🐰"
